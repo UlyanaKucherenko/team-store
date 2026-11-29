@@ -14,11 +14,15 @@
 
 **[Демо](https://ulyanakucherenko.github.io/team-store/#/about)**
 
-[English](README.md) | **Русский**
-
 <p align="center">
   <a href="https://ulyanakucherenko.github.io/team-store/#/about">
-    <img src="/screenshots/ulyanakucherenko_github_io_20261129_104732.png" alt="maroon-catalog-page" width="880" />
+    <img src="/screenshots/main.png" alt="maroon-main-page" width="280" />
+  </a>
+  <a href="https://ulyanakucherenko.github.io/team-store/#/catalog">
+    <img src="/screenshots/catalog.png" alt="maroon-catalog-page" width="280" />
+  </a>
+  <a href="https://ulyanakucherenko.github.io/team-store/#/cart">
+    <img src="/screenshots/cart.png" alt="maroon-cart-page" width="280" />
   </a>
 </p>
 
@@ -85,6 +89,7 @@
 
 ## Структура проекта
 
+```text
 team-store/
 ├── .github/
 │ └── workflows/
@@ -163,12 +168,13 @@ team-store/
 ├── README.md
 ├── tsconfig.json
 └── vite.config.ts
+```
 
 ## Запуск проекта
 
 ```bash
 git clone https://github.com/UlyanaKucherenko/team-store
-cd <репозиторий>
+cd team-store
 npm ci
 npm run dev
 ```
